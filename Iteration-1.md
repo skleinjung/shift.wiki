@@ -29,3 +29,13 @@
   * https://www.electron.build/configuration/publish#recommended-github-releases-workflow
 
 ## November 1
+
+* Setup automated publishing of electron builds to GitHub releases. Setting up the auto-merge workflows for PRs, release-drafter, and the appropriate electron-build config took several hours. It will be interesting to reflect later if the time savings from that was worth it.
+
+### Lessons
+
+* `release-drafter` ignores `name-template` and names everything 'Draft' if there are no prior releases
+
+### Questions
+
+* CICD worth it for these kinds of projects?
