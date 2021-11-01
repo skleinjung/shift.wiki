@@ -2,15 +2,15 @@
 
 ## Timesheet
 
-| Date | Hours | Notes
-|:----:|:-----:| -----
-| 10/30 | 2.5 | 10:30pm - 1:00am
-| 11/1 | - | 
-| 11/2 | - |
-| 11/3 | - |
-| 11/4 | - |
-| 11/5 | - |
-| 11/6 | - |
+| Date | Hours | Points | Notes
+|:----:|:-----:|:------:|
+| 10/30 | 2.5 | 1 | 10:30pm - 1:00am
+| 11/1 | - | - | 
+| 11/2 | - | - | 
+| 11/3 | - | - | 
+| 11/4 | - | - | 
+| 11/5 | - | - | 
+| 11/6 | - | - | 
 
 ## TODO
 
@@ -21,7 +21,7 @@
 Progress:
 
 * Completed planning tasks (design document, project epics, iteration 1 issues)
-* Begin work on Electron project
+* Setup Electron project (Closed #8, 1pt)
   * https://www.section.io/engineering-education/desktop-application-with-react/
   * https://medium.com/@kitze/%EF%B8%8F-from-react-to-an-electron-app-ready-for-production-a0468ecb1da3
   * Complicated significantly by using Docker devcontainer. Required xwindows setup, seccomp configuration, etc. Probably not worth it in the end, but it's what I had.
