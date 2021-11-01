@@ -35,6 +35,7 @@
 ### Lessons
 
 * `release-drafter` ignores `name-template` and names everything 'Draft' if there are no prior releases
+* Real annoying to line up the package.json version, tags, and release names with release-drafter and electron-build.
 
 ### Questions
 
