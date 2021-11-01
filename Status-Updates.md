@@ -18,8 +18,6 @@
 
 ## October 31
 
-Progress:
-
 * Completed planning tasks (design document, project epics, iteration 1 issues)
 * Setup Electron project (Closed #8, 1pt)
   * https://www.section.io/engineering-education/desktop-application-with-react/
