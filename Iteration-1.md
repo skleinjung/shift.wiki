@@ -1,17 +1,5 @@
 # Status
 
-## Timesheet
-
-| Date | Hours | Points | Notes
-|:----:|:-----:|:------:| ----- |
-| 10/30 | 2.5 | 1 | 10:30pm - 1:00am
-| 11/1 | 3.5 | 2 | 9:30am - 1:00pm<br />3:45pm - 4:45pm|
-| 11/2 | - | - | |
-| 11/3 | - | - | |
-| 11/4 | - | - | |
-| 11/5 | - | - | |
-| 11/6 | - | - | |
-
 ## TODO
 
 * Consider reviewing more thorough electron/create-react-app setup documentation: https://mmazzarolo.com/blog/2021-08-12-building-an-electron-application-using-create-react-app/
