@@ -1,11 +1,11 @@
-# Status Updates
+# Status
 
 ## Timesheet
 
 | Date | Hours | Points | Notes
 |:----:|:-----:|:------:| ----- |
 | 10/30 | 2.5 | 1 | 10:30pm - 1:00am
-| 11/1 | - | - | |
+| 11/1 | - | - | 9:30am |
 | 11/2 | - | - | |
 | 11/3 | - | - | |
 | 11/4 | - | - | |
@@ -27,3 +27,5 @@
 * Found information on GitHub publishing:
   * https://www.electron.build/configuration/publish#githuboptions
   * https://www.electron.build/configuration/publish#recommended-github-releases-workflow
+
+## November 1
