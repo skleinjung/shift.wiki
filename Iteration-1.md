@@ -36,6 +36,9 @@
 
 * `release-drafter` ignores `name-template` and names everything 'Draft' if there are no prior releases
 * Real annoying to line up the package.json version, tags, and release names with release-drafter and electron-build.
+  * Release name must *not* have 'v' prefix
+  * Tag name *must* have 'v' prefix
+  * Release name must equal package.json version at the time electron build runs
 
 ### Questions
 
