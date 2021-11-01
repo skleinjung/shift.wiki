@@ -39,6 +39,7 @@
   * Release name must *not* have 'v' prefix
   * Tag name *must* have 'v' prefix
   * Release name must equal package.json version at the time electron build runs
+* Electron apps bundle Chromium and are VERY large. ~75mb for 'hello world' on Windows
 
 ### Questions
 
