@@ -48,7 +48,8 @@
   * Setup fonts and installed a couple options to try
   * Implemented 'full-screen menu' (somewhat). Tricky things here are around getting keyboard focus to work in a 'game' way, and not a webpage way. Might want to consider a global input manager to avoid tricky issues with focus
 * Figuring out how to exit the electron app was a bit tricky.
-  * Directly importing 'electron' APIs gave errors, presumably due to webpack configs. Various workarounds using CRA config overrides ([craco](https://github.com/electron/electron/issues/7300#issuecomment-559209576), react-app-rewired) didn't work.
+  * The gist seems to be [use the ipcRenderer to send an exist message](https://stackoverflow.com/a/46655113). However...
+  * Directly importing 'electron' APIs [gave errors](https://github.com/yhirose/react-typescript-electron-sample-with-create-react-app-and-electron-builder/issues/7) (`fs.existsSync is not a function`), presumably due to webpack configs. Various workarounds using CRA config overrides ([craco](https://github.com/electron/electron/issues/7300#issuecomment-559209576), react-app-rewired) didn't work.
   * [Exposing the ipcRenderer via the preload script](https://github.com/electron/electron/issues/9920#issuecomment-336757899) did seem to work, and is what I am currently using
 
 
