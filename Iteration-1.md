@@ -41,3 +41,15 @@
 ### Questions
 
 * CICD worth it for these kinds of projects?
+
+## November 2
+
+* (#TBD): Title screen implementation
+  * Setup fonts and installed a couple options to try
+  * Implemented 'full-screen menu' (somewhat). Tricky things here are around getting keyboard focus to work in a 'game' way, and not a webpage way. Might want to consider a global input manager to avoid tricky issues with focus
+
+### Lessons
+
+* Elements that aren't normally focusable require `tabindex={0|-1|#}` to be focused via `.focus()`
+* Callback refs are handy, and solve the problem of 'run this whenever the ref changes'
+* Create react app is handy for font and image handling to be seamless
