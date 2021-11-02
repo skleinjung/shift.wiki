@@ -24,8 +24,10 @@
 * [#5](https://github.com/skleinjung/shift/issues/5): 
   * Basic text in a div was fast enough for a turn based game if it was black and white
   * Adding colors required too many elements to perform well
-  * Investigated pixi.js. Encountered [bug where monospace fonts do not have correct character widths](https://github.com/pixijs/pixijs/issues/7758).
-* [#7](https://github.com/skleinjung/shift/issues/7): Got integration with React 'for free' since we are using HTML components for the map
+  * Investigated pixi.js. Encountered [bug where monospace fonts do not have correct character widths](https://github.com/pixijs/pixijs/issues/7758). Due to this or something else, monospace fonts are not 'monospace' when strings are rendered.
+  * Decided to render each character individually, and manually space them on a grid. This is needed for individual tinting anyway.
+* [#7](https://github.com/skleinjung/shift/issues/7): Integrate map rendering with react
+  * Dynamically resizing the canvas was a pain, but most likely due to basic css stuff and not react (internal content wasn't scaling up)
 
 ### Lessons
 
