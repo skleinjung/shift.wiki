@@ -44,14 +44,15 @@
 
 ## November 2
 
-* (#TBD): Title screen implementation
+* [#10](https://github.com/skleinjung/shift/issues/10): Title screen implementation
   * Setup fonts and installed a couple options to try
   * Implemented 'full-screen menu' (somewhat). Tricky things here are around getting keyboard focus to work in a 'game' way, and not a webpage way. Might want to consider a global input manager to avoid tricky issues with focus
 * Figuring out how to exit the electron app was a bit tricky.
   * The gist seems to be [use the ipcRenderer to send an exist message](https://stackoverflow.com/a/46655113). However...
   * Directly importing 'electron' APIs [gave errors](https://github.com/yhirose/react-typescript-electron-sample-with-create-react-app-and-electron-builder/issues/7) (`fs.existsSync is not a function`), presumably due to webpack configs. Various workarounds using CRA config overrides ([craco](https://github.com/electron/electron/issues/7300#issuecomment-559209576), react-app-rewired) didn't work.
   * [Exposing the ipcRenderer via the preload script](https://github.com/electron/electron/issues/9920#issuecomment-336757899) did seem to work, and is what I am currently using
-* (#TBD): Expedition ended screen. Created general screen styles and layout
+* [#21](https://github.com/skleinjung/shift/issues/21): Expedition ended screen. Created general screen styles and layout
+* Using 'recoil' for state management. It appears very unopinionated and quick to bootstrap. It is a pre-1.x release, though. Some credibility given that it is developed by former React team members.
 
 ### Lessons
 
