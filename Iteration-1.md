@@ -21,6 +21,8 @@
 * [#9](https://github.com/skleinjung/shift/issues/9): Setup automated publishing of electron builds to GitHub releases. Setting up the auto-merge workflows for PRs, release-drafter, and the appropriate electron-build config took several hours. It will be interesting to reflect later if the time savings from that was worth it.
 * Changed to local dev, due to lack of GPU when running in docker.
 * [#14](https://github.com/skleinjung/shift/issues/14): Basic app layout and styles. Began creation of text panel component.
+* [#5](https://github.com/skleinjung/shift/issues/5): Didn't prototype 3d or sprite rendering options, since basic text in a div was fast enough for a turn based game
+* [#7](https://github.com/skleinjung/shift/issues/7): Got integration with React 'for free' since we are using HTML components for the map
 
 ### Lessons
 
