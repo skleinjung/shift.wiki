@@ -51,10 +51,11 @@
   * The gist seems to be [use the ipcRenderer to send an exist message](https://stackoverflow.com/a/46655113). However...
   * Directly importing 'electron' APIs [gave errors](https://github.com/yhirose/react-typescript-electron-sample-with-create-react-app-and-electron-builder/issues/7) (`fs.existsSync is not a function`), presumably due to webpack configs. Various workarounds using CRA config overrides ([craco](https://github.com/electron/electron/issues/7300#issuecomment-559209576), react-app-rewired) didn't work.
   * [Exposing the ipcRenderer via the preload script](https://github.com/electron/electron/issues/9920#issuecomment-336757899) did seem to work, and is what I am currently using
-
+* (#TBD): Expedition ended screen. Created general screen styles and layout
 
 ### Lessons
 
 * Elements that aren't normally focusable require `tabindex={0|-1|#}` to be focused via `.focus()`
 * Callback refs are handy, and solve the problem of 'run this whenever the ref changes'
 * Create react app is handy for font and image handling to be seamless
+* React styling - classes are global, modules, probably want 'styled-components' at some point
