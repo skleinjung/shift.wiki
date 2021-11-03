@@ -65,6 +65,11 @@
 * React styling - classes are global, modules, probably want 'styled-components' at some point
 
 ## November 3
-
-* Spent significant time figuring out how to access Recoil state from inside Pixi tick handlers, without creating excess gl contexts, etc. 
+* [#36](https://github.com/skleinjung/shift/issues/36): Added pause menu and quit option
+  * Spent significant time figuring out how to access Recoil state from inside Pixi tick handlers, without creating excess gl contexts, etc. 
   * Can utilize 'useRecoilCallback' to create tick functions that can access the recoil snapshot in an async manner. The APIs for getting state this way are kind of clunky, unfortunately
+  * did a couple dead-end reworks of the application's pixi integration
+
+### Lessons
+
+* React paradigm doesn't map well to how I tend to structure games. Plan for this, if we continue to use this tech
