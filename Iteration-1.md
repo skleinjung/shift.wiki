@@ -53,6 +53,7 @@
   * [Exposing the ipcRenderer via the preload script](https://github.com/electron/electron/issues/9920#issuecomment-336757899) did seem to work, and is what I am currently using
 * [#21](https://github.com/skleinjung/shift/issues/21): Expedition ended screen. Created general screen styles and layout
 * Using 'recoil' for state management. It appears very unopinionated and quick to bootstrap. It is a pre-1.x release, though. Some credibility given that it is developed by former React team members.
+   * Implemented nifty little action dispatch abstraction to update state
 
 ### Lessons
 
