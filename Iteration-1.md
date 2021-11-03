@@ -63,3 +63,8 @@
 * Callback refs are handy, and solve the problem of 'run this whenever the ref changes'
 * Create react app is handy for font and image handling to be seamless
 * React styling - classes are global, modules, probably want 'styled-components' at some point
+
+## November 3
+
+* Spent significant time figuring out how to access Recoil state from inside Pixi tick handlers, without creating excess gl contexts, etc. 
+  * Can utilize 'useRecoilCallback' to create tick functions that can access the recoil snapshot in an async manner. The APIs for getting state this way are kind of clunky, unfortunately
