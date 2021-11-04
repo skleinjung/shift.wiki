@@ -95,6 +95,7 @@
   * 'db': static types and lookup values, such as creature stats, items, etc
   * 'state': the recoil state, which is immutable and directly drives component rendering in react
   * 'world': the mutable state for a single expedition
+* Added logic to determine when the map view is resized. This is used to determine the size of the viewport, in map cells, so we can properly center it around the player as they move.
 
 ### Lessons
 
