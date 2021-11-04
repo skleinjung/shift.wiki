@@ -73,8 +73,12 @@
   * Not super happy with movement smoothness from the combination of my code/react/pixi/webgl. Need to investigate if tech stack is unworkable, or my code has a problem
   * Glyphs other than lower ascii are not really an option
   * starting using recoil selectors some. it's nice having that all from the same library
+* (# TBD): adding ability to move a player around the map
+  * Created creature model. Starting to see cracks in recoil usage, w/r/t updating creature's coordinates and map's "creature" references together
+  * did not want to have to recreate the entire map structure whenever any cell changes, so i changed map to NOT be an atom so it didn't have to be immutable. need a new plan to determine when to rerender components, now.. for now i have a hack that just subscribes to the player's position
 
 ### Lessons
 
 * React paradigm doesn't map well to how I tend to structure games. Plan for this, if we continue to use this tech
 * The realtime tick updating wasn't needed for a turn-based game, and wasted some time for sure.
+* Immutability in game models -- good idea or terrible?
