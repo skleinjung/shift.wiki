@@ -69,7 +69,12 @@
   * Spent significant time figuring out how to access Recoil state from inside Pixi tick handlers, without creating excess gl contexts, etc. 
   * Can utilize 'useRecoilCallback' to create tick functions that can access the recoil snapshot in an async manner. The APIs for getting state this way are kind of clunky, unfortunately
   * did a couple dead-end reworks of the application's pixi integration
+* [#6](https://github.com/skleinjung/shift/issues/6): add rendering of map and viewport
+  * Not super happy with movement smoothness from the combination of my code/react/pixi/webgl. Need to investigate if tech stack is unworkable, or my code has a problem
+  * Glyphs other than lower ascii are not really an option
+  * starting using recoil selectors some. it's nice having that all from the same library
 
 ### Lessons
 
 * React paradigm doesn't map well to how I tend to structure games. Plan for this, if we continue to use this tech
+* The realtime tick updating wasn't needed for a turn-based game, and wasted some time for sure.
