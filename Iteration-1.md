@@ -82,3 +82,7 @@
 * React paradigm doesn't map well to how I tend to structure games. Plan for this, if we continue to use this tech
 * The realtime tick updating wasn't needed for a turn-based game, and wasted some time for sure.
 * Immutability in game models -- good idea or terrible?
+
+### TODO
+
+* test if immutable map could work?
