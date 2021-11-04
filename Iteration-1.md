@@ -86,3 +86,16 @@
 ### TODO
 
 * test if immutable map could work?
+
+## November 4
+
+* Lost a couple hours due to odd lint issues while running the create-react-app `dev` script. Ultimately just disabled the offending rules vs. lose more time to it
+* Also, using recoil to update several interdepenent models was getting thorny. I decided to have a standalone 'world' model that is mutable and used to drive the rendering and game logic. I'm not sure exactly how that will connect to the recoil state for updating UI panels and such, but I will solve that when needed. All told, spent at least a good day's effort on various reworks to the data structure.
+* This new structure gives several conceptual packages:
+  * 'db': static types and lookup values, such as creature stats, items, etc
+  * 'state': the recoil state, which is immutable and directly drives component rendering in react
+  * 'world': the mutable state for a single expedition
+
+### Lessons
+
+* Might be worth it to have a clearer direction for handling game state before diving in, to avoid significant rework
