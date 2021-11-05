@@ -112,3 +112,9 @@
 
 * Might be worth it to have a clearer direction for handling game state before diving in, to avoid significant rework
 * Web app for games is getting annoying.. electron is big, window resizing issues, scrollbars in web browser, etc.
+
+## November 5
+
+* Combat is too 'sudden' and random, hard to tell what is happening. Need better UI. As a result, I moved #16 (combat log) ahead to this iteration.
+* [#16](https://github.com/skleinjung/shift/issues/16): scrolling message log
+  * Stumbled across a [neat, CSS-only method](https://stackoverflow.com/a/44051405) for keeping messages scrolled to the bottom
