@@ -98,7 +98,7 @@
 * Added logic to determine when the map view is resized. This is used to determine the size of the viewport, in map cells, so we can properly center it around the player as they move.
 * [#11](https://github.com/skleinjung/shift/issues/11): player movement
   * just a whole lot of blood and tears on this one.. react rerendering & data model issues galore. animation is still janky, but good enough to move on for prototype
-* #tbd: add monsters and prototype behavior
+* [#44](https://github.com/skleinjung/shift/issues/44) and [#17](https://github.com/skleinjung/shift/issues/17): add monsters and prototype behavior
   * with a lot of the earlier, annoying heavy lifting done monsters were much easier to add
   * creature types have behavior, behavior creates actions, actions update monster and world state
 
