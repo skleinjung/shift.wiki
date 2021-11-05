@@ -101,10 +101,12 @@
 * [#44](https://github.com/skleinjung/shift/issues/44) and [#17](https://github.com/skleinjung/shift/issues/17): add monsters and prototype behavior
   * with a lot of the earlier, annoying heavy lifting done monsters were much easier to add
   * creature types have behavior, behavior creates actions, actions update monster and world state
-* [#18](https://github.com/skleinjung/shift/issues/19): basic dice combat system
+* [#18](https://github.com/skleinjung/shift/issues/18): basic dice combat system
   * combat system as written was super easy to implement. devil will be in the tuning details
-* [#19](https://github.com/skleinjung/shift/issues/19): characters can attack each other
+* [#19](https://github.com/skleinjung/shift/issues/19) and [#46](https://github.com/skleinjung/shift/issues/46): characters can attack each other
   * player-initiated attacks were straightforward
+  * really rudimentary monster attacks added
+  * hard to tell what is happening and ppl just die
 
 ### Lessons
 
