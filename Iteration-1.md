@@ -96,7 +96,10 @@
   * 'state': the recoil state, which is immutable and directly drives component rendering in react
   * 'world': the mutable state for a single expedition
 * Added logic to determine when the map view is resized. This is used to determine the size of the viewport, in map cells, so we can properly center it around the player as they move.
+* [#11](https://github.com/skleinjung/shift/issues/11): player movement
+  * just a whole lot of blood and tears on this one.. react rerendering & data model issues galore. animation is still janky, but good enough to move on for prototype
 
 ### Lessons
 
 * Might be worth it to have a clearer direction for handling game state before diving in, to avoid significant rework
+* Web app for games is getting annoying.. electron is big, window resizing issues, scrollbars in web browser, etc.
