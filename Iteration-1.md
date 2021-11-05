@@ -118,3 +118,9 @@
 * Combat is too 'sudden' and random, hard to tell what is happening. Need better UI. As a result, I moved #16 (combat log) ahead to this iteration.
 * [#16](https://github.com/skleinjung/shift/issues/16): scrolling message log
   * Stumbled across a [neat, CSS-only method](https://stackoverflow.com/a/44051405) for keeping messages scrolled to the bottom
+* Did a significant refactor of the Creature types and combat, reintroduced 'facets'. Added events.
+  * This took significant time, but the value is dubious for now... Didn't even mention it in the PR title, since it's not a feature
+
+### Lessons
+
+* I tend to wander. Need concrete tasks, and to stick to those. (Or was I paying off debt from doing this earlier?)
