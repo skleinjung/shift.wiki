@@ -120,6 +120,8 @@
   * Stumbled across a [neat, CSS-only method](https://stackoverflow.com/a/44051405) for keeping messages scrolled to the bottom
 * Did a significant refactor of the Creature types and combat, reintroduced 'facets'. Added events.
   * This took significant time, but the value is dubious for now... Didn't even mention it in the PR title, since it's not a feature
+* Added some ui components: List Panel, Inventory List Panel
+* Added basic data model for Items, Containers, and creature inventories to fuel the above
 
 ### Lessons
 
