@@ -126,3 +126,7 @@
 ### Lessons
 
 * I tend to wander. Need concrete tasks, and to stick to those. (Or was I paying off debt from doing this earlier?)
+
+## November 6
+
+* Created 'equipment' data model with the ability to modify creature attributes. The set of attribute modifier methods is generated off of the same attribute list as the creature itself, so should always remain in-sync. I'm pretty happy with how this turned out
