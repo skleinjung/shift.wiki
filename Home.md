@@ -4,4 +4,5 @@ Welcome to the shift wiki!
 
 ## Iteration 1
 
-* [Journal](Iteration 1 - Journal)
+* [Journal](https://github.com/skleinjung/shift/wiki/Iteration-1:-Journal)
+* [Recap](https://github.com/skleinjung/shift/wiki/Iteration-1:-Recap)
