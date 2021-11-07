@@ -1,0 +1,1 @@
+This is a work-in-progress scratch pad with notes on the story content for *Shift: Prelude*.
