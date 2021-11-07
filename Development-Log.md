@@ -10,7 +10,7 @@ The Prelude adventure will tell the story of a grieving man's struggle to recove
 
 ## Gameplay
 
-Shift borrows the visual styling and random elements from classic Rogue-like games, but is tailored to people who do not enjoy character permadeath. Instead, when a character dies or runs out of turns they are pulled back to their home world, and the contents of that dungeon is forever lost to them. The narrative impact of failed objectives, and lost opportunity to capture the unique treasures of that dungeon hopefully make this loss impactful enough to create tension.
+Shift borrows the visual styling and random elements from classic Rogue-like games, but is tailored to people who do not enjoy character permadeath. Instead, when a character dies or runs out of turns they are pulled back to their home world, and the contents of that dungeon is forever lost to them. The narrative impact of failed objectives, and lost opportunity to capture the unique treasures of that dungeon, hopefully make this loss impactful enough to create tension.
 
 Key influences on the design of Shift are:
 
