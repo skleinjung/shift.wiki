@@ -8,7 +8,7 @@ In Shift, the player takes on the role of a "Shifter" -- a sort-of mercenary tha
 
 The Prelude adventure will tell the story of a grieving man's struggle to recover from a great loss, and will use a combination of techniques to convey this story as the adventure unfolds.
 
-## Gameplay
+### Gameplay
 
 Shift borrows the visual styling and random elements from classic Rogue-like games, but is tailored to people who do not enjoy character permadeath. Instead, when a character dies or runs out of turns they are pulled back to their home world, and the contents of that dungeon is forever lost to them. The narrative impact of failed objectives, and lost opportunity to capture the unique treasures of that dungeon, hopefully make this loss impactful enough to create tension.
 
@@ -22,7 +22,7 @@ Specific innovations for the 'Prelude' version of Shift planned for November:
 * World permadeath, as described above
 * Story: A month is not long enough for me to make an adventure game with deep enough content to engage a player for the long time typical of the rogue-like genre. Knowing this, I intend to create narrative elements and give the game a definite "beginning, middle, and end." It is my hope that the gameplay will be engaging enough for a player to complete the story and have a satisfying experience. Replayability of random levels after the story will be possible, of course, for those interested 
 
-## Main Goals
+### Main Goals
 
 Ideally, Shift will:
 
@@ -30,7 +30,7 @@ Ideally, Shift will:
 * Tell a meaningful story through a combination of subtle clues, frequent text descriptions, and occasional vignettes that reveal major plot points.
 * Create reusable system components that can be incorporated into future projects, including: procedural map generation engine, combat system, monster AI and variations, item and equipment system, etc.
 
-## Non Goals
+### Non Goals
 
 The following items have been considered, but are out of scope for this challenge:
 
