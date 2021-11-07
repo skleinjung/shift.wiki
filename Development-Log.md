@@ -8,6 +8,8 @@ In Shift, the player takes on the role of a "Shifter" -- a sort-of mercenary tha
 
 The Prelude adventure will tell the story of a grieving man's struggle to recover from a great loss, and will use a combination of techniques to convey this story as the adventure unfolds.
 
+I am just creating this thread now, but have been working on the project since the start date of the Challenge.
+
 ### Gameplay
 
 Shift borrows the visual styling and random elements from classic Rogue-like games, but is tailored to people who do not enjoy character permadeath. Instead, when a character dies or runs out of turns they are pulled back to their home world, and the contents of that dungeon is forever lost to them. The narrative impact of failed objectives, and lost opportunity to capture the unique treasures of that dungeon, hopefully make this loss impactful enough to create tension.
