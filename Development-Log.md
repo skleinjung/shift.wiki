@@ -22,6 +22,10 @@ Specific innovations for the 'Prelude' version of Shift planned for November:
 * World permadeath, as described above
 * Story: A month is not long enough for me to make an adventure game with deep enough content to engage a player for the long time typical of the rogue-like genre. Knowing this, I intend to create narrative elements and give the game a definite "beginning, middle, and end." It is my hope that the gameplay will be engaging enough for a player to complete the story and have a satisfying experience. Replayability of random levels after the story will be possible, of course, for those interested 
 
+### Schedule
+
+For this challenge, I intend to work on the project for as many hours as I can between when my infant child goes to sleep and 2am. This end time is fairly typical of my sleep schedule, and allows me to wake up refreshed when I need to for work each day. The absolute most this would be is ~6 hours a day (42 hours per week). However, it is likely that I will have other tasks, spend some nights doing things with my wife, and go to bed earlier some days. In practice it will be closer to ~4 hours a day (28 hours per week). I will plan each week's iteration assuming 28 hours of time, but allow myself up to 42 if I can do so comfortably.
+
 ### Main Goals
 
 Ideally, Shift will:
