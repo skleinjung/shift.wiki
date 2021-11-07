@@ -45,3 +45,19 @@ The following items have been considered, but are out of scope for this challeng
 * Magic
 * Card-based combat / "tactics" system
 * Probably more to come!
+
+## Iteration 1
+
+This post summarizes the progress made on Shift during Iteration 1 (10/31 - 11/6).
+
+### Files
+
+* [Release 0.0.7 on GitHub](https://github.com/skleinjung/shift/releases/tag/v0.0.7)
+* [Design Document v1.1](https://github.com/skleinjung/shift/blob/8b18e12a43095f004d11ce221d43d35a57863b18/docs/design.md)k
+
+### Progress Screenshots
+
+Day 2 - Rendering and Layout Prototype
+
+
+
