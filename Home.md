@@ -4,4 +4,4 @@ Welcome to the shift wiki!
 
 ## Iteration 1
 
-* [Journal|Iteration 1 - Journal]
+* [Journal](Iteration 1 - Journal)
