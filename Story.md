@@ -10,7 +10,7 @@ This will serve as an in-game tutorial of sorts that introduces the player to th
 
 ## *Skull and Bones*
 
-Upon completing the *Skull and Bones* mission, the Shifter will have an interaction with the Wizard. The wizard will take the ring retrieved on the expedition, and throw it carelessly into a huge box full of seemingly-identical rings. This should be portrayed as very odds, and cast some suspicion on the wizards motives.
+Upon completing the *Skull and Bones* mission, the Shifter will have an interaction with the Wizard. The wizard will take the ring retrieved on the expedition, and throw it carelessly into a huge box full of seemingly-identical rings. This should be portrayed as very odd, and cast some suspicion on the wizards motives.
 
 # Branching Points
 
