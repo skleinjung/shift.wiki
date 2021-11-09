@@ -11,3 +11,6 @@
 * Added 'modal' ui component support to expedition screen
 * Added 'item interaction' system for items to report actions they support when on the ground in a creature's cell
 * Implemented drop/pickup capabilities
+* Added treasure spawning to the map, and somewhat correlated monster spawns with treasure
+  * the loot table system is way too complicated, took a long time (~6 hours) to make, and doesn't really work well. will probably complete replace it, so should have spent less time up front
+  * item data and related classes are cumbersome to use also
