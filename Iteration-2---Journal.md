@@ -14,3 +14,7 @@
 * Added treasure spawning to the map, and somewhat correlated monster spawns with treasure
   * the loot table system is way too complicated, took a long time (~6 hours) to make, and doesn't really work well. will probably complete replace it, so should have spent less time up front
   * item data and related classes are cumbersome to use also
+
+## November 9
+
+* Added monster loot when they are killed. They do not currently use the items however.
