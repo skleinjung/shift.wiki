@@ -18,3 +18,9 @@
 ## November 9
 
 * Added monster loot when they are killed. They do not currently use the items however.
+* Lots of ui/ux improvements based on playtesting
+* Started A* pathfinding implementation
+
+## November 10
+
+* Finished pathfinding
