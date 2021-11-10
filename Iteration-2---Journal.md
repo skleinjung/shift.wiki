@@ -24,3 +24,7 @@
 ## November 10
 
 * Finished pathfinding
+* Adding ability to 'click to move'
+  * required reworking engine to allow for multiple turn invocations from a single ui event
+  * there is now a ticking 'game loop' in the world that processes things regardless of the ui.. the ui just sets data when relevant
+  * still some state->ui ugliness, but it's getting better
